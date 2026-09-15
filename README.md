@@ -2,7 +2,6 @@
 
 ![GitHub Stats](https://ghstats.dev/api/card?username=Deepakkr545)
 
-&theme=tokyonight
 <!--
 **Deepakkr545/Deepakkr545** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
